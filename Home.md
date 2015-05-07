@@ -49,4 +49,18 @@ Rawgit does do caching though which means if we try to use it while developing w
 
 Fortunately rawgit can work with specific commit hashes.
 
-# 
+# Git Refs
+
+So the next question is, how can I get the sha for the latest commit on master?  Github has a simple API call for that which looks like this: `GET /repos/:owner/:repo/git/refs/heads/skunkworkz/featureA`.
+
+The result is some JSON that contains an `object.sha` which I can use in my rawgit.com URL.
+
+# Actual code
+
+
+# Crosswalk Cordova compatible plugins
+
+
+# Build
+
+The last step before downloading the APK is to build it.  Just run the `cordova/build` command from the project directory.
