@@ -60,7 +60,7 @@ The result is some JSON that contains an `object.sha` which I can use in my rawg
 
 # Actual code
 
-The basic trick of getting the head ref (the `req()` function is just a `GET` and `JSON.parse`) and adding the script tag to load the app isnpretty simple and gets run when the user presses the `Add/Run` button:
+The basic trick of getting the head ref (the `req()` function is just an HTTP `GET`) and adding the script tag to load the app isnpretty simple and gets run when the user presses the `Add/Run` button:
 
 ``` javascript
    var proj = document.getElementById('run').value;
