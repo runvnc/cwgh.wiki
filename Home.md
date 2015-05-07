@@ -60,13 +60,16 @@ The result is some JSON that contains an `object.sha` which I can use in my rawg
 
 # Actual code
 
+The basic trick of getting the head ref (the `req()` function is just a `GET` and `JSON.parse`) and adding the script tag to load the app isnpretty simple and gets run when the user presses the `Add/Run` button:
+
+
 
 # Crosswalk Cordova compatible plugins
 
 These are the plugins I installed using `plugman`.
 https://github.com/crosswalk-project/crosswalk-website/wiki/Plugins-list-@-3.5.0-supported-by-crosswalk-cordova-android
 
-It is interesting to note the convergence of HTML 5 and core mobile features.  Not everything is covered by HTML 5 though or works quite as smoothly so building an app does have advantages in terms of features from plugins and ease of installation/launch.
+It is interesting to note the convergence of HTML5 and core mobile features.  Not everything is covered by HTML5 though or works quite as smoothly so building an app does have advantages in terms of features from plugins and ease of installation/launch.
 
 # Build
 
