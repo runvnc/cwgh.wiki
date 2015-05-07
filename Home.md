@@ -78,6 +78,8 @@ The meat of this, which is the basic trick of getting the head ref (the `req()` 
       }
 ```
 
+See https://github.com/runvnc/cwgh/blob/master/assets/www/js/index.js
+
 # Crosswalk Cordova compatible plugins
 
 These are the plugins I installed using `plugman`.
