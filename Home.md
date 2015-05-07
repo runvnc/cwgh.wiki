@@ -89,12 +89,12 @@ https://github.com/crosswalk-project/crosswalk-website/wiki/Plugins-list-@-3.5.0
 
 It is interesting to note the convergence of HTML5 and core mobile features.  Not everything is covered by HTML5 though or works quite as smoothly so building an app does have advantages in terms of features from plugins and ease of installation/launch.
 
-# Build
+# Build and Installl
 
-The last step before downloading the APK is to build it.  Just run the `cordova/build` command from the project directory.  The Server Auditor app I use for `ssh`ing into my Linode has a built in SFTP which makes downloading not a big deal.
+The last step before downloading the APK is to build it.  Just run the `cordova/build` command from the project directory.  The Server Auditor app I use for `ssh`ing into my Linode has a built in SFTP which simplifies downloading the APK.
 
 # Use
 
-Once you have your shell app you can just push the `main.js` code to github and then press the Add/Run again (or Reload first) in order to test your updates.  I have a script that makes the push one short command.
+Once you have your shell app installed you can just push the `main.js` code to any github repo and then press the Add/Run again (or Reload first) in order to test your updates or someone else's app.  I have a script that makes the push one short command.
 
 You may have some variation on this workflow or on the idea in general that you could try out in your own fork or whatever.
