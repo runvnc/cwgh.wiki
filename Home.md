@@ -70,4 +70,10 @@ It is interesting to note the convergence of HTML 5 and core mobile features.  N
 
 # Build
 
-The last step before downloading the APK is to build it.  Just run the `cordova/build` command from the project directory.
+The last step before downloading the APK is to build it.  Just run the `cordova/build` command from the project directory.  The Server Auditor app I use for `ssh`ing into my Linode has a built in SFTP which makes downloading not a big deal.
+
+# Use
+
+Once you have your shell app you can just push the `main.js` code to github and then press the Add/Run again (or Reload first) in order to test your updates.  I have a script that makes the push one short command.
+
+You may have some variation on this workflow or on the idea in general that you could try out in your own fork or whatever.
