@@ -46,3 +46,7 @@ https://code.google.com/p/chromium/issues/detail?id=180007
 Lots of people want their github content to be served with a proper MIME type and so there happens to be at least one solution: http://rawgit.com.  Rawgit is run by a great guy as a free service.
 
 Rawgit does do caching though which means if we try to use it while developing with a URL referencing the master branch we will be blocked for a few minutes from accessing our updated script until the cache expires.
+
+Fortunately rawgit can work with specific commit hashes.
+
+# 
