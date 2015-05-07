@@ -38,5 +38,11 @@ That is the best explanation (I think) for why the performance of the canvas was
 
 Crosswalk is similar to Cordova but built with a browser that supports HTML 5 like WebRTC and WebGL (and luckily also has a non-broken rendering system/canvas).
 
-One thing that is also different is that it has strict MIME checkinng and supports the header `X-Content-Type-Options: nosniff` which means loading my script by addding a `script` tag to `head` doesn't work with the github.com origin.
+One thing that is also different is that it has strict MIME checking and supports the header `X-Content-Type-Options: nosniff` which means loading my script by addding a `script` tag to `head` doesn't work with the github.com origin.  See 
+https://code.google.com/p/chromium/issues/detail?id=180007
 
+# rawgit.com
+
+Lots of people want their github content to be served with a proper MIME type and so there happens to be at least one solution: http://rawgit.com.  Rawgit is run by a great guy as a free service.
+
+Rawgit does do caching though which means if we try to use it while developing with a URL referencing the master branch we will be blocked for a few minutes from accessing our updated script until the cache expires.
