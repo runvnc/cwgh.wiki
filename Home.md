@@ -34,3 +34,9 @@ Eventually I found this bug listing: https://code.google.com/p/chromium/issues/d
 
 That is the best explanation (I think) for why the performance of the canvas was so horrible in my Cordova app: its based on that Chromium build which apparently has a broken rendering system that just cannot animate smoothly at all.
 
+# Crosswalk
+
+Crosswalk is similar to Cordova but built with a browser that supports HTML 5 like WebRTC and WebGL (and luckily also has a non-broken rendering system/canvas).
+
+One thing that is also different is that it has strict MIME checkinng and supports the header `X-Content-Type-Options: nosniff` which means loading my script by addding a `script` tag to `head` doesn't work with the github.com origin.
+
