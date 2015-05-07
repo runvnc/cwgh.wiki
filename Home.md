@@ -26,11 +26,11 @@ The basic idea is to create an app which has all of the most common plugins pre-
 
 # Cordova (Chromium) Rendering Bugs
 
-I will get into how I finally got this to work the way I wanted in a moment, but first let me explain an issue I ran into.  I had my original Cordova app set up wih several of the most popular plugins installed.  I tested it with a few APIs (see `runvnc/getpic` and `runvnc/getloc`.  I even uploaded it to Google Play (search for `ghrun`) and thought I wad mostly done.
+I will get into how I finally got this to work the way I wanted in a moment, but first let me explain an issue I ran into.  I had my original Cordova app set up wih several of the most popular plugins installed.  I tested it with a few APIs (see `runvnc/getpic` and `runvnc/getloc`.  I even uploaded it to Google Play (search for `ghrun`) and thought I was mostly done.
 
 Then I went to try out the next thing I had planned which was a simple 3d game.  I decided to use a canvas-based 3d renderer since my graphics were going to be very retro and basic (wireframe maybe).  So I created my repo, cat'ed the phoria 3d library and my test code with a spinning cube, and tried to run it with `ghrun`.
 
-Amd my cube appeared spinning away, but I noticed it was not spinning smoothly.   In fact, with nothing but a cube and plane in the scene, I was only getting about 5 frames per second!  I tested the same code in browsers and it worked fine.
+And my cube appeared spinning away, but I noticed it was not spinning smoothly.   In fact, with nothing but a cube and plane in the scene, I was only getting about 5 frames per second!  I tested the same code in browsers and it worked fine.
 
 Eventually I found this bug listing: https://code.google.com/p/chromium/issues/detail?id=315111
 
