@@ -34,9 +34,9 @@ Eventually I found this bug listing: https://code.google.com/p/chromium/issues/d
 
 That is the best explanation (I think) for why the performance of the canvas was so horrible in my Cordova app: its based on that Chromium build which apparently has a broken rendering system that just cannot animate smoothly at all.
 
-# Crosswalk
+# Crosswalk Cordova
 
-Crosswalk is similar to Cordova but built with a browser that supports HTML 5 like WebRTC and WebGL (and luckily also has a non-broken rendering system/canvas).
+Crosswalk is similar to Cordova but built with a browser that supports HTML 5 like WebRTC and WebGL (and luckily also has a non-broken rendering system/canvas).  See 
 
 One thing that is also different is that it has strict MIME checking and supports the header `X-Content-Type-Options: nosniff` which means loading my script by addding a `script` tag to `head` doesn't work with the github.com origin.  See 
 https://code.google.com/p/chromium/issues/detail?id=180007
@@ -60,6 +60,8 @@ The result is some JSON that contains an `object.sha` which I can use in my rawg
 
 # Crosswalk Cordova compatible plugins
 
+These are the plugins I installed using `plugman`.
+https://github.com/crosswalk-project/crosswalk-website/wiki/Plugins-list-@-3.5.0-supported-by-crosswalk-cordova-android
 
 # Build
 
