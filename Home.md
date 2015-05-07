@@ -16,4 +16,12 @@ I went through quite a variety of bluetooth keyboards before realizing that the 
 
 # Cordova
 
-I wanted to try building apps and I have a web background so Cordova was the natural choice.  If you are following the same path the starting 
+I wanted to try building apps and I have a web background so Cordova was the natural choice.  If you are following the same path the starting point is to look at the cordova app on npmjs.com and read about it.
+
+# Basic idea
+
+The basic idea is to create an app which has all of the most common plugins pre-installed, and then dynamically load a script from a github repo.
+
+# Cordova Rendering Bugs
+
+I will get into how I finally got this to work in a moment, but first let me explain an issue I ran into.  I had my original Cordova app set up wih several of the most popular plugins installed.  I tested it with a few APIs (see `runvnc/getpic` and `runvnc/getloc`.  I even uploaded it to Google Play (search for `ghrun`) and thought I wad mostly done.
