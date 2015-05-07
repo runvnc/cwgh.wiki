@@ -20,7 +20,7 @@ I wanted to try building apps and I have a web background so Cordova was the nat
 
 # Basic idea
 
-The basic idea is to create an app which has all of the most common plugins pre-installed, and then when you enter a user and repo, it dynamically loads your script.  So to just test out apps or ideas you only need the one actual app.
+The basic idea is to create an app which has all of the most common plugins pre-installed, and then when you enter a user and repo, it dynamically loads your script.  So to just test out apps or ideas you only need the one actual app installed.
 
 # Cordova (Chromium) Rendering Bugs
 
@@ -65,6 +65,8 @@ The result is some JSON that contains an `object.sha` which I can use in my rawg
 
 These are the plugins I installed using `plugman`.
 https://github.com/crosswalk-project/crosswalk-website/wiki/Plugins-list-@-3.5.0-supported-by-crosswalk-cordova-android
+
+It is interesting to note the convergence of HTML 5 and core mobile features.  Not everything is covered by HTML 5 though or works quite as smoothly so building an app does have advantages in terms of features from plugins and ease of installation/launch.
 
 # Build
 
