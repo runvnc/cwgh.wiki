@@ -37,8 +37,11 @@ That is the best explanation (I think) for why the performance of the canvas was
 # Crosswalk Cordova
 
 Crosswalk is similar to Cordova but built with a browser that supports HTML 5 like WebRTC and WebGL (and luckily also has a non-broken rendering system/canvas).  See 
+https://crosswalk-project.org/documentation/cordova.html
 
-One thing that is also different is that it has strict MIME checking and supports the header `X-Content-Type-Options: nosniff` which means loading my script by addding a `script` tag to `head` doesn't work with the github.com origin.  See 
+I was a bit confused about which download I needed.  The first time I accidentally downloaded the x86 one and couldn't figure out why my APKs wouldn't load.
+
+One thing that is also different from the WebView in regular Cordova is that this one has strict MIME checking and supports the header `X-Content-Type-Options: nosniff` which means loading my script by addding a `script` tag to `head` doesn't work with the github.com origin.  See 
 https://code.google.com/p/chromium/issues/detail?id=180007
 
 # rawgit.com
