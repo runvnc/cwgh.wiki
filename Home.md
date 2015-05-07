@@ -62,7 +62,19 @@ The result is some JSON that contains an `object.sha` which I can use in my rawg
 
 The basic trick of getting the head ref (the `req()` function is just a `GET` and `JSON.parse`) and adding the script tag to load the app isnpretty simple and gets run when the user presses the `Add/Run` button:
 
+``` javascript
+   var proj = document.getElementById('run').value;
 
+        var url = 'https://api.github.com/repos/' +
+                  proj +'/git/refs/heads/master';
+        req(url, function(res) { 
+          res = JSON.parse(res);
+          var script = document.createElement('script');
+          script.type = 'text/javascript';
+          script.src = 'https://cdn.rawgit.com/'+proj+'/'+res.object.sha+'/main.js';
+          document.getElementsByTagName('head')[0].appendChild(script);
+        });
+```
 
 # Crosswalk Cordova compatible plugins
 
