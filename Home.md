@@ -6,6 +6,8 @@ This is a Crosswalk Cordova shell with the main plugins pre-installed.  It can r
 
 If you don't want/need to customize or experiment with this you can just search for my app on the Google Play store under `XWalk Cordova Github Runner`.
 
+*Note: If you fork this, remember to change the Admob Ids.*
+
 # Android device as development machine?
 
 Several months ago I realized I could use a new development machine since my laptop's keyboard and touchpad were slightly broken, and my laptop was kind of trying to melt itself.
