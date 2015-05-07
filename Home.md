@@ -16,7 +16,7 @@ I went through quite a variety of bluetooth keyboards before realizing that the 
 
 # Cordova
 
-I wanted to try building apps and I have a web background so Cordova was the natural choice.  If you are following the same path the starting point is to look at the `cordova` app on npmjs.com and read about it.
+I wanted to try building apps and I have a web background so Cordova was the natural choice.  If you are following the same path the starting point is to look at the `cordova` module on npmjs.com and read about it.
 
 # Basic idea
 
