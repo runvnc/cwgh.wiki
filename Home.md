@@ -22,7 +22,7 @@ I wanted to try building apps and I have a web background so Cordova was the nat
 
 The basic idea is to create an app which has all of the most common plugins pre-installed, and then when you enter a user and repo, it dynamically loads your script.  So to just test out apps or ideas you only need the one actual app.
 
-# Cordova Rendering Bugs
+# Cordova (Chromium) Rendering Bugs
 
 I will get into how I finally got this to work the way I wanted in a moment, but first let me explain an issue I ran into.  I had my original Cordova app set up wih several of the most popular plugins installed.  I tested it with a few APIs (see `runvnc/getpic` and `runvnc/getloc`.  I even uploaded it to Google Play (search for `ghrun`) and thought I wad mostly done.
 
@@ -39,7 +39,7 @@ That is the best explanation (I think) for why the performance of the canvas was
 Crosswalk is similar to Cordova but built with a browser that supports HTML 5 like WebRTC and WebGL (and luckily also has a non-broken rendering system/canvas).  See 
 https://crosswalk-project.org/documentation/cordova.html
 
-I was a bit confused about which download I needed.  The first time I accidentally downloaded the x86 one and couldn't figure out why my APKs wouldn't load.
+I was a bit confused about which download I needed.  The first time I accidentally downloaded the x86 one and couldn't figure out why my APKs wouldn't load.  Eventually I was successful using the one labelled Cordova Android (ARM).  See https://crosswalk-project.org/documentation/downloads.html
 
 One thing that is also different from the WebView in regular Cordova is that this one has strict MIME checking and supports the header `X-Content-Type-Options: nosniff` which means loading my script by addding a `script` tag to `head` doesn't work with the github.com origin.  See 
 https://code.google.com/p/chromium/issues/detail?id=180007
