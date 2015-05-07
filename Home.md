@@ -1,6 +1,6 @@
 # Overview
 
-This is a Cordova Crosswalk shell with the main plugins pre-installed.  It can run app code (almost) directly out of a github repo. It is useful if you want to do dev/testing using a native Android device only rather than running the emulator on your laptop or rebuilding and downloading/installing your app everytime.
+This is a Crosswalk Cordova shell with the main plugins pre-installed.  It can run app code (almost) directly out of a github repo. It is useful if you want to do dev/testing using a native Android device only rather than running the emulator on your laptop or rebuilding and downloading/installing your app everytime.
 
 If you don't want/need to customize or experiment with this you can just search for my app on the Google Play store under `XWalk Cordova Github Runner`.
 
